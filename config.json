@@ -1,0 +1,42 @@
+{
+    "GlobalManager": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "MachineManager": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "DownloadServer": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "GatewayServer": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "FarmManager": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "AgentServer": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "ShardManager": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    },
+    "GameServer": {
+        "exe": "",
+        "dll": "",
+        "hidden": false
+    }
+}
